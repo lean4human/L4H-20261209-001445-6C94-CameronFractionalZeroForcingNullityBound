@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The empty graph is permitted and both invariants are zero there.",
+      "clause": "finite-simple-graphs",
+      "conclusion": "The registered inequality is tested for every graph, including disconnected graphs.",
+      "definitions": "Fintype supplies finitely many vertices and SimpleGraph supplies symmetric irreflexive adjacency.",
+      "dependencies": "Cameron et al. v3, §1 and §6.2, with Mathlib SimpleGraph.",
+      "hypotheses": "Decidable vertex equality and adjacency support finite computations and exist classically on this domain.",
+      "nonvacuity": "The domain includes every edgeless or complete finite graph and the 17-vertex graph in Mojallal’s Theorem 1.1.",
+      "quantifiers": "Every finite undirected simple graph is covered. A finite graph on any labels can be relabelled on Fin n.",
+      "scope_and_credit": "Question 6.1 appears under the same number in all three versions. The five authors posed it in 2023.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The full vertex set is a fort on every nonempty graph, and the empty set is excluded.",
+      "clause": "fort",
+      "conclusion": "Exactly one neighbor is forbidden at each outside vertex.",
+      "definitions": "Finset.filter counts adjacent members of F and therefore computes the intersection cardinality with the open neighborhood.",
+      "dependencies": "Cameron et al. v3, §1 and Definition 2.1.",
+      "hypotheses": "The fort must contain at least one vertex. The cardinality test is imposed only on vertices outside the fort.",
+      "nonvacuity": "Every isolated vertex yields a singleton fort.",
+      "quantifiers": "The neighbor test applies at every vertex outside the given finite set.",
+      "scope_and_credit": "This is the fort notion used to define the fractional transversal in Definition 2.3.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "On the empty graph no fort constraints remain and the empty sum is zero.",
+      "clause": "fractional-zero-forcing",
+      "conclusion": "The infimum is the minimum fractional transversal cost in Definition 2.3.",
+      "definitions": "The cost is the sum over all vertices. Covering every fort is equivalent to covering each inclusion-minimal fort by finite descent and monotonicity of sums of nonnegative weights.",
+      "dependencies": "Cameron et al. v3, Definitions 2.1 and 2.3. Any vertices omitted by the fort hypergraph can be assigned zero in the whole-vertex formulation.",
+      "hypotheses": "Weights are nonnegative and every fort has total weight at least one.",
+      "nonvacuity": "All-one weights are feasible. The feasible sublevel of cost at most the number of vertices is closed and lies in a compact cube, so the infimum is attained.",
+      "quantifiers": "The objective ranges over all real vertex weight functions satisfying the nonnegativity and covering constraints.",
+      "scope_and_credit": "The finite matching number ft is the invariant in the first sentence of Question 6.1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The empty matrix has nullity zero. The zero matrix is admissible on an edgeless graph.",
+      "clause": "real-symmetric-nullity",
+      "conclusion": "The bounded nonempty set of attainable natural nullities has a greatest element and the supremum equals it.",
+      "definitions": "SymGraphMatrices requires real matrix symmetry and exact nonzero support for distinct adjacent vertices. The diagonal is arbitrary. The nullity is the real finrank of the kernel of the matrix-times-column linear map.",
+      "dependencies": "Cameron et al. v3, §1, pp. 1–2, and Mathlib Matrix.IsSymm, mulVecLin and Module.finrank.",
+      "hypotheses": "There is no extra constraint on diagonal entries or on edge values beyond nonzero support and symmetry.",
+      "nonvacuity": "The zero-diagonal adjacency matrix is admissible and all nullities are at most the number of vertices.",
+      "quantifiers": "The supremum ranges over nullities of all admissible real symmetric matrices indexed by V.",
+      "scope_and_credit": "The paper’s Proposition 6.3 uses the larger combinatorially symmetric class and addresses ft.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Equality at zero is permitted. Strict positive Z* − M gives a counterexample.",
+      "clause": "question-6-1-second-inequality",
+      "conclusion": "The Lean inequality has the direction M(G) ≥ Z*(G) from the second sentence of Question 6.1.",
+      "definitions": "The natural maximum nullity is cast to the reals for comparison with the fractional cover value.",
+      "dependencies": "Cameron et al. v3, §6.2, p. 23 and §6.3, Table 6.2. Mojallal v1, Theorem 1.1, Proposition 3.3 and Proposition 3.7.",
+      "hypotheses": "Only the finite simple graph domain and its underlying computational instances are required.",
+      "nonvacuity": "Mojallal’s connected 17-vertex graph gives Z* ≥ 10/3 with M ≤ 3.",
+      "quantifiers": "One inequality for each finite simple graph.",
+      "scope_and_credit": "Thomas R. Cameron, Leslie Hogben, Franklin H. J. Kenter, Seyed Ahmad Mojallal and Houston Schuerger posed the question. Seyed Ahmad Mojallal published the counterexample in arXiv:2612.08785v1.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "f978846c3021ae995d161b59ea192627e898d0be4c8677d9bd9b552f7877fc89",
+  "repository": "lean4human/L4H-20261209-001445-6C94-CameronFractionalZeroForcingNullityBound",
+  "reviewer_operation": "site-review-LAHCYENd-oQXUs3sXGWagGuI-Wli_oYGyJq_E1D7qyk",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The five-author source states both inequalities in Question 6.1. The second sentence uses Z*, defined in Definition 2.3, and M, defined over real symmetric matrices in §1. The frozen manuscript and Lean retain these invariants and all finite simple graphs. Every fort contains a minimal fort. Nonnegative weights extend the minimal-fort inequalities to all forts. The all-ones feasible sublevel is compact, so the fractional infimum is attained. The adjacency matrix makes the matrix class nonempty and attainable nullities are natural numbers bounded by the graph order, so the supremum is a maximum. The empty graph gives equality. The original source leaves the second inequality unresolved, while Mojallal subsequently gives a counterexample to the full proposition.",
+  "source_digest": "4bfdd792baeb2cfb7e656da289cb1aed941d693c68a31b713329b6e1566fdf68",
+  "target_id": "proposition"
+}
