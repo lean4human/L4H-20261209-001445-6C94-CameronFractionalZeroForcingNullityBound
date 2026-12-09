@@ -9,5 +9,37 @@
   "harness_revision": "37a30f9844354f84a03ea53e59afca8da5f730cf",
   "repository": "lean4human/L4H-20261209-001445-6C94-CameronFractionalZeroForcingNullityBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Does $M(G)\\ge Z^*(G)$ hold for every finite simple graph $G$?",
+          "title": "Cameron et al.’s Question 6.1 on fractional zero forcing as a lower bound for maximum nullity",
+          "value": "Zero forcing bounds the maximum nullity of matrices with a fixed graph. This question asks whether the relaxation of zero forcing to a fractional fort cover gives a lower bound on the same matrix invariant."
+        },
+        "zh": {
+          "statement": "是否对每个有限简单图 $G$ 都有 $M(G)\\ge Z^*(G)$？",
+          "title": "Cameron 等人问题 6.1 的分数零迫数是否为最大零化度下界",
+          "value": "零迫数为固定图支撑的对称矩阵的最大零化度提供上界。本问考察将零迫数松弛为分数堡覆盖后，是否得到同一矩阵不变量的下界。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Thomas R. Cameron",
+          "Leslie Hogben",
+          "Franklin H. J. Kenter",
+          "Seyed Ahmad Mojallal",
+          "Houston Schuerger"
+        ],
+        "locator": "§6.2, p. 23, Question 6.1, second sentence. 第 6.2 节第 23 页，问题 6.1 的第二句。",
+        "path": "README.md",
+        "prior_credit": "Cameron, Hogben, Kenter, Mojallal and Schuerger posed the question in 2023. Mojallal’s Theorem 1.1 supplies a later written counterexample. The separate TrureTuring formal result at the cited revision gives an unbounded gap on connected graphs of bounded degree, which gives a counterexample at threshold zero.",
+        "revision": "6cd28ec1692db06d640c0bddd18b2c04a6a21925",
+        "sha256": "4bfdd792baeb2cfb7e656da289cb1aed941d693c68a31b713329b6e1566fdf68"
+      },
+      "state": "preparing",
+      "target_digest": "2dadcacbf9bb3cb5427964d7e0237cc3446d11bb1304a48fc9ac714c56298220"
+    }
+  }
 }
