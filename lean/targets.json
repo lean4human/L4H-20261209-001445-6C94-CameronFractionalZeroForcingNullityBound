@@ -24,6 +24,30 @@
           "value": "零迫数为固定图支撑的对称矩阵的最大零化度提供上界。本问考察将零迫数松弛为分数堡覆盖后，是否得到同一矩阵不变量的下界。"
         }
       },
+      "review": {
+        "boundary_cases": "The empty graph has both values zero. All definitions also apply to disconnected graphs and graphs with isolated vertices.",
+        "correspondence": {
+          "conclusion": "The target asks universally whether the fractional zero forcing number is a lower bound for maximum nullity.",
+          "correspondence": "The Lean ordering reverses the display order via ≤, casts natural nullity to the reals and preserves the question's quantification and meaning.",
+          "definitions": "The paper’s minimum fractional transversal and maximum real symmetric nullity agree with the Lean infimum and supremum, respectively.",
+          "hypotheses": "Finite undirected simple graphs with arbitrary adjacency subject to simplicity and no connectivity or degree hypothesis.",
+          "reviewer": "site-review-LAHCYENd-oQXUs3sXGWagGuI-Wli_oYGyJq_E1D7qyk",
+          "scope": "Question 6.1, second sentence. The first sentence compares maximum nullity with the integer fort packing number. Mojallal’s separate connected-unbounded-gap question quantifies over every real threshold.",
+          "source_statement": "Cameron et al., arXiv:2310.17904v3, §6.2, Question 6.1, p. 23, second sentence. The identical sentence appears in v1 and v2, p. 19."
+        },
+        "dependencies": "Cameron et al. §1, §2 Definitions 2.1 and 2.3, and §6.2. The target elaborates under Lean 4.35.0 and the frozen Mathlib pin.",
+        "domains": "Finite simple graphs and real weights and symmetric matrices.",
+        "evidence": {
+          "audit_sha256": "c82b3d20cbb2f4f1e3872bcd8b45162a2042f03502265e39a7ee4145e756ce4d",
+          "owner_pull_request": 1,
+          "proposal_sha256": "f978846c3021ae995d161b59ea192627e898d0be4c8677d9bd9b552f7877fc89"
+        },
+        "nonvacuity": "Both optimization domains are nonempty for every graph. Unit weights cover all forts and the adjacency matrix realizes the required matrix support.",
+        "preparer": "site-publication-6cd28ec1692db06d640c0bddd18b2c04a6a21925",
+        "reviewer": "site-review-LAHCYENd-oQXUs3sXGWagGuI-Wli_oYGyJq_E1D7qyk",
+        "source_sha256": "4bfdd792baeb2cfb7e656da289cb1aed941d693c68a31b713329b6e1566fdf68",
+        "target_digest": "2dadcacbf9bb3cb5427964d7e0237cc3446d11bb1304a48fc9ac714c56298220"
+      },
       "source": {
         "authors": [
           "Thomas R. Cameron",
@@ -38,7 +62,7 @@
         "revision": "6cd28ec1692db06d640c0bddd18b2c04a6a21925",
         "sha256": "4bfdd792baeb2cfb7e656da289cb1aed941d693c68a31b713329b6e1566fdf68"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "2dadcacbf9bb3cb5427964d7e0237cc3446d11bb1304a48fc9ac714c56298220"
     }
   }
